@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Stories</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@600&display=swap">
+<style>
+/* VOICE: calm, plain, trustworthy. IDEA: the cover of a story book. PICTURE: the book-and-arrow mark.
+   COLOUR: deep indigo field, white, violet accent. TYPE: Literata titles, system body. LAYOUT: one centred column. */
+:root{color-scheme:light dark;--bg:light-dark(#2a1660,#140a30);--ink:#fff;--soft:light-dark(#d9cffb,#bfb2ee);--card:light-dark(#3a2380,#22124d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;display:grid;place-items:center;overflow-x:clip}
+main{max-width:640px;padding:48px 20px;text-align:center}
+svg{width:120px;height:120px}
+h1{font-family:Literata,Georgia,serif;font-weight:600;font-size:clamp(36px,7vw,52px);line-height:1.05;margin:20px 0 12px}
+p{color:var(--soft);margin:0 auto 14px;max-width:34em}
+.box{background:var(--card);border-radius:16px;padding:20px;margin:28px 0;text-align:left}
+.box p{margin:0;color:var(--ink)}
+nav{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;border:1px solid var(--soft);border-radius:999px;padding:10px 20px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--card);outline:2px solid var(--soft);outline-offset:2px}
+small{display:block;margin-top:32px;color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<svg viewBox="0 0 120 120" aria-hidden="true">
+  <rect width="120" height="120" rx="28" fill="#4b2a9c"/>
+  <path d="M24 38c12-4 24-3 34 4v46c-10-6-22-7-34-3z" fill="#fff"/>
+  <path d="M96 38c-12-4-24-3-34 4v46c10-6 22-7 34-3z" fill="#fff"/>
+  <path d="M46 58h18v-8l14 14-14 14v-8H46z" fill="#4b2a9c"/>
+</svg>
+<h1>Daily Stories</h1>
+<p>Original fiction in short parts. Betrayals, small-town horror and end-of-the-world nights, told one cliffhanger at a time.</p>
+<div class="box">
+  <p><strong>About our uploader.</strong> Daily Stories uses a private tool to send finished episodes from our
+  production computer to the drafts of our own TikTok account. Nothing is posted automatically: we review every
+  episode in TikTok and post it by hand. The tool has no public users and collects no viewer data.</p>
+</div>
+<nav>
+  <a href="terms.html">Terms of Service</a>
+  <a href="privacy.html">Privacy Policy</a>
+</nav>
+<small>All stories are fiction. Contact: send a direct message to the Daily Stories account on TikTok.</small>
+</main>
+</body>
+</html>
