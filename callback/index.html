@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Stories: signing in</title>
+<style>body{font:17px/1.6 system-ui,sans-serif;background:#2a1660;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:20px}a{color:#d9cffb}</style>
+</head>
+<body>
+<main>
+<h1>Finishing sign-in…</h1>
+<p id="msg">Handing you back to the Daily Stories uploader on this computer.</p>
+</main>
+<script>
+// TikTok redirects here (it does not accept localhost redirect URIs). Pass the one-time code and state on to the
+// uploader running on this computer. The code is useless without the app secret and PKCE verifier held locally.
+{
+  const target = 'http://localhost:8941/callback/' + location.search;
+  if (location.search) { location.replace(target); }
+  setTimeout(() => {
+    document.getElementById('msg').innerHTML =
+      'If nothing happens, make sure the Daily Stories uploader is open, then <a href="' + target.replace(/"/g, '%22') + '">continue</a>.';
+  }, 3000);
+}
+</script>
+</body>
+</html>
